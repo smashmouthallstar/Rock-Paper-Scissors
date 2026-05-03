@@ -2,7 +2,7 @@
 
 // TO DO: See if anon or arrow function will be more appropriate here below.
 
-// Create function to return rock paper or scissors as string for compute
+// Create function to return rock paper or scissors as string for computer
 function getComputerChoice() {
 	const num = Math.random()
 	if (num <= .33) {
