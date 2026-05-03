@@ -11,12 +11,12 @@ function getComputerChoice() {
 		return "scissors";}
 }
 
-//Create function to return rock paper or scissors as string for human
+// Create function to return rock paper or scissors as string for human
 function getHumanChoice() {
 	const choice = prompt("What will you throw?");
 	return choice.toLowerCase();
 }
 
-//Declare score variables
+// Declare score variables
 let humanScore = 0;
 let computerScore = 0;
