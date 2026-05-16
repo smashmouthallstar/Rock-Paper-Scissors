@@ -62,7 +62,7 @@ function playRound (computerChoice = getComputerChoice(), humanChoice = getHuman
 		console.log("Rock beats scissors, you win!");
 	} else if (computerChoice == "scissors" && humanChoice == "paper") {
 		winner = "computer";
-		console.log("Scissors beats paper, you lose :(");
+		console.log();
 	}
 
 	// Increment winner score
@@ -79,3 +79,19 @@ function playRound (computerChoice = getComputerChoice(), humanChoice = getHuman
 	}
 }
 
+// RPS UI
+
+const rock = document.createElement("button");
+rock.textContent = "Rock";
+const paper = document.createElement("button");
+paper.textContent = "Paper";
+const scissors = document.createElement("button");
+scissors.textContent = "Scissors";
+
+let buttons = document.querySelectorAll("button");
+
+const body = document.querySelector("body");
+
+body.appendChild(rock);
+body.appendChild(paper);
+body.appendChild(scissors);
