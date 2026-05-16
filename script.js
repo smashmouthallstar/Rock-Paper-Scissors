@@ -79,23 +79,3 @@ function playRound (computerChoice = getComputerChoice(), humanChoice = getHuman
 	}
 }
 
-// Create function to play 5 rounds and output winner
-
-function playGame() {
-	humanScore = 0;
-	computerScore = 0;
-	let i = 1;
-	while (i != 6) {
-		console.log(`Round ${i}!`);
-		playRound();
-		i++;
-	}
-	
-	if (computerScore < humanScore) {
-		console.log("You win!");
-	} else { 
-		console.log("Better luck next time! You lose!");
-	}
-}
-
-playRound(getComputerChoice(),getHumanChoice());
