@@ -47,7 +47,7 @@ function playRound (computerChoice = getComputerChoice(), humanChoice = getHuman
 
 	if (computerChoice == "paper" && humanChoice == "scissors") {
 		winner = "human";
-		console.log("Scissors beats paper, you win!");
+		gameMessage.textContent = ("Scissors beats paper, you win!");
 	} else if (computerChoice == "paper" && humanChoice == "rock") {
 		winner = "computer";
 		console.log("Paper beats rock, you lose :(");
@@ -60,7 +60,7 @@ function playRound (computerChoice = getComputerChoice(), humanChoice = getHuman
 		console.log("Rock beats scissors, you win!");
 	} else if (computerChoice == "scissors" && humanChoice == "paper") {
 		winner = "computer";
-		console.log();
+		console.log("Scissors beats paper, you lose :(");
 	}
 
 	// Increment winner score
