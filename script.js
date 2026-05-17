@@ -15,9 +15,8 @@ function getComputerChoice() {
 }
 
 // Create function to return rock paper or scissors as string for human
-function getHumanChoice() {
-	const choice = prompt("What will you throw?");
-	return choice.toLowerCase();
+function getHumanChoice(choice) { 
+	return choice
 }
 
 // Declare score variables
@@ -88,7 +87,15 @@ paper.textContent = "Paper";
 const scissors = document.createElement("button");
 scissors.textContent = "Scissors";
 
-let buttons = document.querySelectorAll("button");
+rock.addEventListener("click", () => {
+	playRound(getComputerChoice(),"rock");
+});
+paper.addEventListener("click", () => {
+	playRound(getComputerChoice(),"paper");
+});
+scissors.addEventListener("click", () => {
+	playRound(getComputerChoice(),"scissors");
+});
 
 const body = document.querySelector("body");
 
