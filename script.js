@@ -78,7 +78,9 @@ function playRound (computerChoice = getComputerChoice(), humanChoice = getHuman
 
 	if (computerScore == 5 || humanScore == 5) {
 		gameMessage.textContent = `${winner} wins!`;
-
+		computerScore = 0;
+		humanScore = 0;
+		score.textContent = (`Human score: ${humanScore}\nComputer score: ${computerScore}`);
 	}
 }
 
