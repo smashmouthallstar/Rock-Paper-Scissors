@@ -35,7 +35,6 @@ function playRound (computerChoice = getComputerChoice(), humanChoice = getHuman
 	
 	// Computer plays rock conditions
 	
-	// DEBUG: console.log(`The winner is currently ${winner}.`)
 	if (computerChoice == "rock" && humanChoice == "paper") { 
 		winner = "human";
 		console.log("Paper beats rock, you win!");
@@ -65,7 +64,6 @@ function playRound (computerChoice = getComputerChoice(), humanChoice = getHuman
 	}
 
 	// Increment winner score
-	// DEBUG: console.log(`The winner is currently ${winner}.`)
 	if (winner == "human") {
 		humanScore += 1;
 		console.log(`Human score is ${humanScore} and computer score is ${computerScore}`);
@@ -86,6 +84,8 @@ const paper = document.createElement("button");
 paper.textContent = "Paper";
 const scissors = document.createElement("button");
 scissors.textContent = "Scissors";
+const div = document.createElement("div");
+div.textContent = "What will you throw?";
 
 rock.addEventListener("click", () => {
 	playRound(getComputerChoice(),"rock");
@@ -102,3 +102,4 @@ const body = document.querySelector("body");
 body.appendChild(rock);
 body.appendChild(paper);
 body.appendChild(scissors);
+body.appendChild(div);
